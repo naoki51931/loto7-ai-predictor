@@ -90,3 +90,7 @@ refresh='''                    OutlinedButton(onClick = {
                     }) { Text("最新データ取得") }
 '''
 s=s.replace(marker,refresh+marker,1)
+
+# Persist the online-sync changes in the generated Android source.
+p.write_text(s, encoding='utf-8')
+print('Added latest-data refresh and automatic sync')
